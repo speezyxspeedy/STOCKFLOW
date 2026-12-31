@@ -1,0 +1,6 @@
+{
+  "name": "STOCKFLOW",
+  "description": "Smart Procurement & Supplier Management SaaS for managing suppliers, purchase orders, goods receiving, invoices, payments, inventory reorders, and supplier performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
